@@ -7,7 +7,6 @@
 <img src="https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
 <img src="https://img.shields.io/badge/Status-Learning-22C55E?style=for-the-badge" alt="Learning"/>
 
-
 A hands-on repository documenting my journey of learning React.js through small examples, exercises, forms, state-driven components, and mini applications.
 
 Explore the code · Report an issue
